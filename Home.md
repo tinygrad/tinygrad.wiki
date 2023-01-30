@@ -33,7 +33,7 @@ Making efficient computational accelerators is complex, by keeping the interface
 │   ├── lazy.py - Things that deal with the lazy Evaluation of Tensors
 │   ├── llops - Definitions for low level Operations 
 │   ├── mlops.py - Mid level Operations 
-│   ├── nn - Nural network level things
+│   ├── nn - Neural network level things
 │   ├── ops.py - Basic definitions for Tensor Operations 
 │   ├── shape - Things that deal with Tensor shapes
 │   └── tensor.py - Main Tensor Class
